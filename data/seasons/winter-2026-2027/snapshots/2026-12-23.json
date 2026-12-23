@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-23",
+  "divisions": {
+    "1-BRODEUR": [
+      {
+        "team": "Stealth",
+        "abbr": "SLTH",
+        "gp": 6,
+        "w": 4,
+        "l": 2,
+        "t": 0,
+        "otl": 0,
+        "pts": 8,
+        "wpct": 0.667,
+        "position": 1
+      },
+      {
+        "team": "Renegades",
+        "abbr": "RNGD",
+        "gp": 6,
+        "w": 4,
+        "l": 2,
+        "t": 0,
+        "otl": 0,
+        "pts": 8,
+        "wpct": 0.667,
+        "position": 2
+      },
+      {
+        "team": "Morris Moose Knuckles",
+        "abbr": "KNKL",
+        "gp": 7,
+        "w": 4,
+        "l": 3,
+        "t": 0,
+        "otl": 0,
+        "pts": 8,
+        "wpct": 0.571,
+        "position": 3
+      },
+      {
+        "team": "H-Town Assassins",
+        "abbr": "H-T",
+        "gp": 7,
+        "w": 1,
+        "l": 6,
+        "t": 0,
+        "otl": 0,
+        "pts": 2,
+        "wpct": 0.143,
+        "position": 4
+      }
+    ],
+    "2-MANNO NORTH": [
+      {
+        "team": "Kong's Hockey Club",
+        "abbr": "Kong",
+        "gp": 6,
+        "w": 4,
+        "l": 2,
+        "t": 0,
+        "otl": 0,
+        "pts": 8,
+        "wpct": 0.667,
+        "position": 1
+      },
+      {
+        "team": "Venom",
+        "abbr": "VENM",
+        "gp": 7,
+        "w": 4,
+        "l": 3,
+        "t": 0,
+        "otl": 0,
+        "pts": 8,
+        "wpct": 0.571,
+        "position": 2
+      },
+      {
+        "team": "Yetis",
+        "abbr": "YETI",
+        "gp": 6,
+        "w": 3,
+        "l": 3,
+        "t": 0,
+        "otl": 0,
+        "pts": 6,
+        "wpct": 0.5,
+        "position": 3
+      },
+      {
+        "team": "Outlaws",
+        "abbr": "OTLW",
+        "gp": 7,
+        "w": 2,
+        "l": 5,
+        "t": 0,
+        "otl": 0,
+        "pts": 4,
+        "wpct": 0.286,
+        "position": 4
+      }
+    ],
+    "2-MANNO SOUTH": [
+      {
+        "team": "Whalers",
+        "abbr": "WHAL",
+        "gp": 7,
+        "w": 5,
+        "l": 1,
+        "t": 1,
+        "otl": 0,
+        "pts": 11,
+        "wpct": 0.786,
+        "position": 1
+      },
+      {
+        "team": "Force",
+        "abbr": "FORC",
+        "gp": 7,
+        "w": 4,
+        "l": 1,
+        "t": 2,
+        "otl": 0,
+        "pts": 10,
+        "wpct": 0.714,
+        "position": 2
+      },
+      {
+        "team": "Wolves",
+        "abbr": "WLVE",
+        "gp": 6,
+        "w": 4,
+        "l": 1,
+        "t": 0,
+        "otl": 1,
+        "pts": 9,
+        "wpct": 0.75,
+        "position": 3
+      },
+      {
+        "team": "Dirty Rats",
+        "abbr": "RATS",
+        "gp": 7,
+        "w": 1,
+        "l": 5,
+        "t": 1,
+        "otl": 0,
+        "pts": 3,
+        "wpct": 0.214,
+        "position": 4
+      },
+      {
+        "team": "Rattlers",
+        "abbr": "RTLR",
+        "gp": 7,
+        "w": 1,
+        "l": 6,
+        "t": 0,
+        "otl": 0,
+        "pts": 2,
+        "wpct": 0.143,
+        "position": 5
+      }
+    ],
+    "3-STEVENS NORTH": [
+      {
+        "team": "Hammerheads",
+        "abbr": "HAMR",
+        "gp": 7,
+        "w": 6,
+        "l": 0,
+        "t": 1,
+        "otl": 0,
+        "pts": 13,
+        "wpct": 0.929,
+        "position": 1
+      },
+      {
+        "team": "Stingers",
+        "abbr": "STNG",
+        "gp": 7,
+        "w": 6,
+        "l": 1,
+        "t": 0,
+        "otl": 0,
+        "pts": 12,
+        "wpct": 0.857,
+        "position": 2
+      },
+      {
+        "team": "Rolling Thunder",
+        "abbr": "RTHN",
+        "gp": 7,
+        "w": 4,
+        "l": 2,
+        "t": 1,
+        "otl": 0,
+        "pts": 9,
+        "wpct": 0.643,
+        "position": 3
+      },
+      {
+        "team": "Kodiakbears",
+        "abbr": "KODI",
+        "gp": 8,
+        "w": 4,
+        "l": 3,
+        "t": 1,
+        "otl": 0,
+        "pts": 9,
+        "wpct": 0.563,
+        "position": 4
+      },
+      {
+        "team": "Benders",
+        "abbr": "BNDR",
+        "gp": 8,
+        "w": 3,
+        "l": 4,
+        "t": 1,
+        "otl": 0,
+        "pts": 7,
+        "wpct": 0.438,
+        "position": 5
+      },
+      {
+        "team": "Omega Moo",
+        "abbr": "OMoo",
+        "gp": 8,
+        "w": 1,
+        "l": 6,
+        "t": 0,
+        "otl": 1,
+        "pts": 3,
+        "wpct": 0.188,
+        "position": 6
+      },
+      {
+        "team": "Narwhals",
+        "abbr": "NRWL",
+        "gp": 7,
+        "w": 0,
+        "l": 7,
+        "t": 0,
+        "otl": 0,
+        "pts": 0,
+        "wpct": 0,
+        "position": 7
+      }
+    ],
+    "3-STEVENS SOUTH": [
+      {
+        "team": "Rebels",
+        "abbr": "REBL",
+        "gp": 8,
+        "w": 8,
+        "l": 0,
+        "t": 0,
+        "otl": 0,
+        "pts": 16,
+        "wpct": 1,
+        "position": 1
+      },
+      {
+        "team": "Phantoms",
+        "abbr": "PHTM",
+        "gp": 8,
+        "w": 5,
+        "l": 3,
+        "t": 0,
+        "otl": 0,
+        "pts": 10,
+        "wpct": 0.625,
+        "position": 2
+      },
+      {
+        "team": "Warriors",
+        "abbr": "WARR",
+        "gp": 7,
+        "w": 3,
+        "l": 3,
+        "t": 1,
+        "otl": 0,
+        "pts": 7,
+        "wpct": 0.5,
+        "position": 3
+      },
+      {
+        "team": "Cold Front",
+        "abbr": "COLD",
+        "gp": 7,
+        "w": 3,
+        "l": 4,
+        "t": 0,
+        "otl": 0,
+        "pts": 6,
+        "wpct": 0.429,
+        "position": 4
+      },
+      {
+        "team": "Montclair Menace",
+        "abbr": "MON",
+        "gp": 7,
+        "w": 1,
+        "l": 5,
+        "t": 1,
+        "otl": 0,
+        "pts": 3,
+        "wpct": 0.214,
+        "position": 5
+      },
+      {
+        "team": "Shell Shockers",
+        "abbr": "SHEL",
+        "gp": 7,
+        "w": 1,
+        "l": 6,
+        "t": 0,
+        "otl": 0,
+        "pts": 2,
+        "wpct": 0.143,
+        "position": 6
+      }
+    ]
+  }
+}
